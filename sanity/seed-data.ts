@@ -354,6 +354,46 @@ export const articles: SeedArticle[] = [
       ],
     ],
   },
+  {
+    slug: "dna-test-which-medicines-pharmacogenomics",
+    question: "Can a DNA test tell me which medicines will work for me?",
+    topicSlug: "types-of-tests",
+    order: 0,
+    shortAnswer:
+      "Partly, yes. A specific kind of genetic test called pharmacogenomic testing can tell you how your body is likely to process certain medications, which can help a doctor choose a drug or a dose more accurately. It does not cover every medicine, it does not guarantee a drug will work, and it never replaces your doctor's judgement.",
+    body: [
+      [
+        { b: "What pharmacogenomic testing actually does." },
+        " Your body breaks down most drugs using a set of liver enzymes. The genes that build those enzymes vary from person to person, and that variation is normal and inherited. Because of it, the same standard dose of a medicine can be cleared too quickly by one person, too slowly by another, and at just the right rate by a third. Someone who clears a drug very fast may get little benefit from a standard dose, while someone who clears it very slowly may build up too much and experience stronger side effects.",
+      ],
+      [
+        "A pharmacogenomic test reads the genes behind these enzymes, the best known being a family called CYP enzymes, and sorts you into broad categories for a given drug pathway, such as a normal metaboliser, a slow metaboliser, an ultra-rapid metaboliser, or a poor metaboliser. A doctor can use that information to anticipate whether you are likely to need a lower dose, a higher dose, more careful monitoring, or a different medicine altogether. It turns part of what used to be trial and error into something closer to an informed starting point.",
+      ],
+      [
+        { b: "Where it genuinely helps." },
+        " This testing is most established and most useful for a handful of well-studied drug classes. Certain antidepressants and psychiatric medicines, where finding the right drug and dose can otherwise take months of frustrating trial and error, with real impact on quality of life. Some heart and blood-thinning medicines, where dosing precision matters directly for safety and effectiveness. Specific pain medicines, where some people get almost no relief and others get an unexpectedly strong effect from a normal dose, both traceable to metaboliser status. A few chemotherapy drugs, where dosing is tightly linked to how efficiently the body clears them, and getting it wrong has serious consequences. For these categories, knowing your metaboliser status upfront can spare you avoidable side effects, or a stretch of medication that was never going to suit your biology in the first place.",
+      ],
+      [
+        { b: "What it cannot do." },
+        " It cannot tell you a medicine is guaranteed to work, or guaranteed to be completely safe. Drug response depends on many things beyond genetics, including your age, your kidney and liver function, the other medicines and supplements you take, your diet, alcohol, and the nature of the condition being treated. A pharmacogenomic test narrows uncertainty, it does not eliminate it. It also only covers the specific drugs and genes it was designed to read, so a clean result is not a blanket green light for every medication you might ever take. A negative or 'normal' result on one pathway tells you nothing about a drug that travels through a different pathway.",
+      ],
+      [
+        { b: "The one rule that matters most." },
+        " Never start, stop, or change the dose of any medicine based on a genetic report on your own. A pharmacogenomic result is a tool for a conversation with your doctor or pharmacist, not an instruction you act on independently. The result tells them something useful about your biology, and they decide how to weigh it against everything else they know about you. Acting on a report alone, without that clinical context, can be genuinely dangerous, especially with heart, psychiatric, or blood-thinning medicines.",
+      ],
+      [
+        { b: "Is it worth it in India right now?" },
+        " Pharmacogenomic testing is becoming routine in some health systems abroad but is still offered unevenly in India, even though the relevant gene variants are well documented in Indian populations. If you are about to begin a long-term psychiatric or cardiac medicine, or you have a history of strange reactions to standard doses, it can be reasonable to ask your doctor whether testing is available and sensible for your specific situation. For a one-off short course of a common, low-risk medicine, it is usually unnecessary and not worth the cost.",
+      ],
+      [
+        "A good way to think about it: this is a test you consider when the stakes of getting a medication wrong are high, the treatment is long-term, or past experience suggests your body handles drugs unusually. In those cases, the information can save months of difficulty.",
+      ],
+      [
+        { b: "How we make this call." },
+        " Plain language, always. Reviewed by people with genetics training. India-aware. We say when we don't know. Free, no selling.",
+      ],
+    ],
+  },
 
   // ---- 04 · Understanding your results ----
   {
@@ -562,5 +602,33 @@ export const quickAnswers: SeedQuickAnswer[] = [
       "Increasingly yes, because saliva kits ship anywhere without temperature-controlled transport.",
     relatedSlug: "at-home-testing-outside-big-cities",
     order: 10,
+  },
+  {
+    question: "Does a normal wellness DNA kit include this?",
+    answer:
+      "Usually not in any clinically usable form. Pharmacogenomic testing is a distinct, more specialised test. Always check exactly what a kit covers before assuming.",
+    relatedSlug: "dna-test-which-medicines-pharmacogenomics",
+    order: 11,
+  },
+  {
+    question: "Do I need a prescription for pharmacogenomic testing?",
+    answer:
+      "Clinical pharmacogenomic testing is best done through a doctor, who can interpret it against your full medical picture and act on it safely.",
+    relatedSlug: "dna-test-which-medicines-pharmacogenomics",
+    order: 12,
+  },
+  {
+    question: "Will a pharmacogenomic result ever change?",
+    answer:
+      "No. Your metaboliser genes stay the same for life, so a good-quality result remains valid, although the clinical guidelines built around it can be updated over time.",
+    relatedSlug: "dna-test-which-medicines-pharmacogenomics",
+    order: 13,
+  },
+  {
+    question: "Can a pharmacogenomic test replace seeing a doctor?",
+    answer:
+      "No. It is information for your doctor to use, not a substitute for medical advice or supervision.",
+    relatedSlug: "dna-test-which-medicines-pharmacogenomics",
+    order: 14,
   },
 ];

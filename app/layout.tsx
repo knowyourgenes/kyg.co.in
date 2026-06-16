@@ -18,7 +18,7 @@ export const metadata: Metadata = {
     template: "%s · kyg.co.in",
   },
   description:
-    "Plain-language answers to the questions people actually ask about genetic testing — how it works, what it can and can't tell you, what your results mean, and how to think about cost, privacy, and next steps. No jargon, no selling. Free for everyone.",
+    "Plain-language answers to the questions people actually ask about genetic testing - how it works, what it can and can't tell you, what your results mean, and how to think about cost, privacy, and next steps. No jargon, no selling. Free for everyone.",
 };
 
 export default function RootLayout({
