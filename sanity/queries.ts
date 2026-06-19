@@ -35,6 +35,12 @@ export const articleIndexQuery = groq`*[_type == "article"] | order(order asc) {
 
 export const topicSlugsQuery = groq`*[_type == "topic" && defined(slug.current)][].slug.current`;
 
+// Sitemap entries: slug + a real modification date (manual publishedAt, else _updatedAt).
+export const topicSitemapQuery = groq`*[_type == "topic" && defined(slug.current)]{
+  "slug": slug.current,
+  "publishedAt": coalesce(publishedAt, _updatedAt)
+}`;
+
 export const topicBySlugQuery = groq`*[_type == "topic" && slug.current == $slug][0] {
   "slug": slug.current,
   title, summary, intro, iconKey,
@@ -47,6 +53,12 @@ export const topicBySlugQuery = groq`*[_type == "topic" && slug.current == $slug
 }`;
 
 export const articleSlugsQuery = groq`*[_type == "article" && defined(slug.current)][].slug.current`;
+
+// Sitemap entries: slug + a real modification date (manual publishedAt, else _updatedAt).
+export const articleSitemapQuery = groq`*[_type == "article" && defined(slug.current)]{
+  "slug": slug.current,
+  "publishedAt": coalesce(publishedAt, _updatedAt)
+}`;
 
 export const articleBySlugQuery = groq`*[_type == "article" && slug.current == $slug][0] {
   "slug": slug.current,

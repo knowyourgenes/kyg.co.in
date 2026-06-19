@@ -5,8 +5,10 @@ import {
   topicsQuery,
   articleIndexQuery,
   topicSlugsQuery,
+  topicSitemapQuery,
   topicBySlugQuery,
   articleSlugsQuery,
+  articleSitemapQuery,
   articleBySlugQuery,
   quickAnswersQuery,
 } from "./queries";
@@ -104,6 +106,12 @@ export type QuickAnswer = {
   order?: number;
 };
 
+// Slug + a real modification date, used to build sitemap entries.
+export type SitemapEntry = {
+  slug: string;
+  publishedAt?: string;
+};
+
 export type HomeData = {
   content: HomepageContent;
   topics: Topic[];
@@ -155,6 +163,12 @@ export async function getTopicSlugs(): Promise<string[]> {
   return (await client.fetch<string[]>(topicSlugsQuery)) ?? [];
 }
 
+export async function getTopicSitemapEntries(): Promise<SitemapEntry[]> {
+  const client = getClient();
+  if (!isSanityConfigured || !client) return [];
+  return (await client.fetch<SitemapEntry[]>(topicSitemapQuery)) ?? [];
+}
+
 export async function getTopicBySlug(
   slug: string,
 ): Promise<TopicWithArticles | null> {
@@ -168,6 +182,12 @@ export async function getArticleSlugs(): Promise<string[]> {
   const client = getClient();
   if (!isSanityConfigured || !client) return [];
   return (await client.fetch<string[]>(articleSlugsQuery)) ?? [];
+}
+
+export async function getArticleSitemapEntries(): Promise<SitemapEntry[]> {
+  const client = getClient();
+  if (!isSanityConfigured || !client) return [];
+  return (await client.fetch<SitemapEntry[]>(articleSitemapQuery)) ?? [];
 }
 
 export async function getArticleBySlug(slug: string): Promise<Article | null> {
