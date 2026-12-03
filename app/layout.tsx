@@ -13,6 +13,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://kyg.co.in"),
   title: {
     default: "kyg.co.in · the genetic-testing help centre",
     template: "%s · kyg.co.in",
