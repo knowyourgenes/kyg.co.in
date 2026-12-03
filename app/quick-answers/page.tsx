@@ -5,7 +5,7 @@ import SiteFooter from "../../components/SiteFooter";
 import QuickAnswersList from "../../components/QuickAnswersList";
 import { getQuickAnswers, getSiteContent } from "../../sanity/fetch";
 
-export const revalidate = 60;
+export const revalidate = 3600;
 
 export async function generateMetadata(): Promise<Metadata> {
   const content = await getSiteContent();
